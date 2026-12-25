@@ -3,7 +3,7 @@ from tkinter import filedialog
 from tkinter import simpledialog
 
 window = tk.Tk()
-window.title("player400l's Notepad!")
+window.title("simple notepad")
 window.geometry("1280x1080")
 
 menubar = tk.Menu(window)
